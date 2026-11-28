@@ -60,8 +60,14 @@ struct ContentView: View {
                 Text("범주를 선택하세요")
             }
         } detail: {
-            
-            
+            if let selectedImage {
+                Image(systemName: selectedImage)
+                    .resizable()
+                    .aspectRatio(contentMode: .fit)
+                    .padding()
+            } else {
+                Text("사진을 선택하세요")
+            }
         }
     }
 }
