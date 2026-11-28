@@ -69,6 +69,7 @@ struct ContentView: View {
                 Text("사진을 선택하세요")
             }
         }
+        .navigationSplitViewStyle(.balanced)
     }
 }
 
