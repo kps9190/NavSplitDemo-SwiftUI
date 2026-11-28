@@ -8,15 +8,31 @@
 import SwiftUI
 
 struct ContentView: View {
-    var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
-    }
+    
+    @State private var categories = [
+        IconCategory(categoryName: "폴더", images: [
+            "questionmark.folder.ar",
+            "questionmark.folder",
+            "questionmark.folder.fill.ar",
+            "folder.fill.badge.gear",
+            "questionmark.folder.fill"
+        ]),
+        
+        IconCategory(categoryName: "원", images: [
+            "books.circle",
+            "books.vertical.circle",
+            "book.circle.fill",
+            "book.closed.circle"
+        ]),
+        
+        IconCategory(categoryName: "구름", images: [
+            "cloud.rain",
+            "cloud",
+            "cloud.drizzle.fill",
+            "cloud.fill",
+            "cloud.drizzle"
+        ])
+    ]
 }
 
 #Preview {
